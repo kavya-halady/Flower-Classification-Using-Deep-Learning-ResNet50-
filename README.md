@@ -118,13 +118,13 @@ The trained model supports:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Flower-Classification.git
+git clone https://github.com/kavya-halady/Flower-Classification-Using-Deep-Learning-ResNet50-
 ```
 
 ### 2. Navigate to the Project
 
 ```bash
-cd Flower-Classification
+cd Flower-Classification-Using-Deep-Learning-ResNet50-
 ```
 
 ### 3. Install Dependencies
