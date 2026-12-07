@@ -167,9 +167,9 @@ Flower-Classification/
 
 ## 👩‍💻 Author
 
-**Your Name**
+**Kavya Halady**
 
-GitHub: https://github.com/your-username
+GitHub: https://github.com/kavya-halady
 
 ---
 
